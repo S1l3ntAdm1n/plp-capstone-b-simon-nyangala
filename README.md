@@ -26,3 +26,10 @@ cd plp-capstone-b-simon-nyangala
 pip install -r requirements.txt
 python data/generate_capstone_data.py
 ```
+## Dashboard Link
+- **Visual Report / Dashboard:**<img width="2080" height="1360" alt="dashboard" src="https://github.com/user-attachments/assets/dbbe4ba0-cd67-4a7a-93ba-2225f8d911d0" />
+
+
+## Author Details
+- **Author:** Simon Nyambu Nyangala
+- **GitHub:** [S1L3NTADM1N](https://github.com/S1LENTADM1N)
