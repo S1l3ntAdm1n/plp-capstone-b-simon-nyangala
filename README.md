@@ -32,4 +32,4 @@ python data/generate_capstone_data.py
 
 ## Author Details
 - **Author:** Simon Nyambu Nyangala
-- **GitHub:** [S1L3NTADM1N](https://github.com/S1LENTADM1N)
+- **GitHub:** [S1L3NTADM1N](https://github.com/S1l3ntAdm1n)
